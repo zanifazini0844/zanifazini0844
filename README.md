@@ -70,7 +70,7 @@ REST API · JWT Auth · Mongoose
 
 ## Problem Solving
 Solved **500+ problems** on Codeforces and other online judges.
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)]([https://codeforces.com/profile/YOUR_HANDLE](https://codeforces.com/profile/zanifa_zini))
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/zanifa_zini))
 
 ---
 
