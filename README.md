@@ -40,15 +40,15 @@ A PWM-based DC motor speed control system built using a 555 timer IC, supporting
 - Privacy-Preserving Machine Learning  
 - Federated Learning  
 - Differential Privacy  
-- Deep Learning  
-- Model Optimization  
-- Embedded AI Systems  
+- Deep Learning
+- Image Segmentation
+- Deep Learning 
 
 
 # Education
 Bachelor of Science in Electrical and Computer Engineering  
 Rajshahi University of Engineering & Technology (RUET)  
-CGPA: 3.76 / 4.00 (up to 5th semester)  
+CGPA: 3.83 / 4.00 (up to 7th semester)  
 2023 – Present
 
 
@@ -58,4 +58,4 @@ Solved more than 500 problems across platforms including Codeforces.
 # Contact
 Email: zanifaislam000@gmail.com  
 GitHub: https://github.com/zanifazini0844  
-LinkedIn: https://www.linkedin.com/in/zanifa-islam-812249181/
+
