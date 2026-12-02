@@ -1,7 +1,7 @@
 # Hi, I'm Zanifa Islam 
 
 Final-year **Electrical & Computer Engineering** undergraduate at **RUET** (Rajshahi University of Engineering & Technology) · CGPA **3.83/4.00** (up to 7th semester).
-I work on **deep learning for image segmentation** and **privacy-preserving machine learning**, and I aim to build a career in **teaching and research** as a CSE lecturer.
+I work on **deep learning for image segmentation**, and I aim to build a career in **teaching and research** as a CSE lecturer.
 
 ---
 
